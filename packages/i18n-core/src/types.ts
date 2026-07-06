@@ -40,6 +40,7 @@ export type IntlFormatters<TBase> = Pick<
     | 'formatDisplayName'
     | 'formatList'
     | 'formatListToParts'
+    | 'formatMessage'
 >;
 
 export type Formatters = Pick<

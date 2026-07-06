@@ -19,5 +19,6 @@ export const getIntlFormatters = <TBase>(
         formatDisplayName: intlFormatters.formatDisplayName,
         formatList: intlFormatters.formatList,
         formatListToParts: intlFormatters.formatListToParts,
+        formatMessage: intlFormatters.formatMessage,
     };
 };
